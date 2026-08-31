@@ -185,7 +185,7 @@ export default function PublicScanPage() {
 
       await scanner.start(
         {
-          facingMode: "user",
+          facingMode: "environment",
         },
 
         {
